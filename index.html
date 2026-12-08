@@ -29,7 +29,7 @@
     <div class="summary">
       <h2>In short</h2>
       <ul>
-        <li>Your health records are stored on your phone in an encrypted database, protected by your PIN.</li>
+        <li>Your health records are stored on your phone in an encrypted database.</li>
         <li>Cloud backup and sync is optional. It is off until you create an account and turn it on.</li>
         <li>Steps and sleep from Health Connect are read only, stay on your phone and are never uploaded.</li>
         <li>No ads, no analytics or tracking SDKs, and we never sell or share your data.</li>
@@ -38,10 +38,10 @@
       </ul>
     </div>
     <h2>Information you enter</h2>
-    <p>You choose what to enter. This can include your name, date of birth, sex, address, phone, email, emergency contact, height, blood type, allergies, conditions, weight entries, medications and reminder times, doses taken or skipped, blood pressure, blood sugar and heart rate readings, medicine stock counts, and doctor appointments (title, doctor, specialty, location, phone and notes).</p>
+    <p>You choose what to enter. This can include your name, date of birth, sex, address, phone, email, emergency contact, the profile picture and colour you pick from the built-in set, height, blood type, allergies, conditions, weight entries, medications and reminder times, doses taken or skipped, blood pressure, blood sugar and heart rate readings, medicine stock counts, and doctor appointments (title, doctor, specialty, location, phone and notes).</p>
     <p>We use this information only to show it back to you, to calculate things like BMI, adherence and days of medicine left, to schedule your reminders, and to build the PDF report you ask for.</p>
     <h2>Storage on your phone</h2>
-    <p>Everything you enter is stored on your phone in a database encrypted with SQLCipher. The encryption key is kept in the Android Keystore through secure storage, and the app is locked with a PIN you set. Screenshots and the recent-apps preview are blocked while the app is open.</p>
+    <p>Everything you enter is stored on your phone in a database encrypted with SQLCipher. The encryption key is a random key kept in the Android Keystore through secure storage. MediBaze has no PIN or app lock of its own (from version 0.10), so anyone who can unlock your phone can open it; use your phone's screen lock to protect it. Screenshots and the recent-apps preview are blocked while the app is open.</p>
     <p>Uninstalling MediBaze, or using Settings &gt; Erase all local data, deletes the database and its key from your phone.</p>
     <h2>Optional cloud backup and sync</h2>
     <p>If you create an account and turn on backup, your records (except Health Connect data) are sent over an encrypted connection to our backend on Supabase, hosted in Sydney, Australia (ap-southeast-2). It is used only to back up your records and sync them between your phones. Each row is tied to your account, and database rules allow only your signed-in account to read or change it.</p>
