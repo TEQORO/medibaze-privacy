@@ -24,7 +24,7 @@
   </head>
   <body>
     <h1>MediBaze privacy policy</h1>
-    <p class="date">Effective 8 December 2026</p>
+    <p class="date">Effective 9 December 2026</p>
     <p>MediBaze is a personal health record app for Android. It helps you keep your profile, health basics, weight, medications, vitals, medicine stock and doctor appointments in one place. This policy explains what MediBaze stores, where it is kept, who can see it and how to delete it. MediBaze is a personal record keeper, not a medical device, and does not give medical advice.</p>
     <div class="summary">
       <h2>In short</h2>
@@ -40,6 +40,7 @@
     <h2>Information you enter</h2>
     <p>You choose what to enter. This can include your name, date of birth, sex, address, phone, email, emergency contact, the profile picture and colour you pick from the built-in set, height, blood type, allergies, conditions, weight entries, medications and reminder times, doses taken or skipped, blood pressure, blood sugar and heart rate readings, medicine stock counts, and doctor appointments (title, doctor, specialty, location, phone and notes).</p>
     <p>We use this information only to show it back to you, to calculate things like BMI, adherence and days of medicine left, to schedule your reminders, and to build the PDF report you ask for.</p>
+    <p>With a Family account you can also keep records for family members, such as a partner, children or parents. For each person you add a name, date of birth and relationship to you, and optionally a short name, sex, picture and colour, plus whatever medicines, readings and appointments you record for them. Their records are stored and protected exactly like yours, are only in your account, and are never shared with them or anyone else by MediBaze. Only add someone if you are allowed to keep their health information, for example as a child's parent or guardian or with an adult's permission.</p>
     <h2>Storage on your phone</h2>
     <p>Everything you enter is stored on your phone in a database encrypted with SQLCipher. The encryption key is a random key kept in the Android Keystore through secure storage. MediBaze has no PIN or app lock of its own (from version 0.10), so anyone who can unlock your phone can open it; use your phone's screen lock to protect it. Screenshots and the recent-apps preview are blocked while the app is open.</p>
     <p>Uninstalling MediBaze, or using Settings &gt; Erase all local data, deletes the database and its key from your phone.</p>
@@ -50,19 +51,24 @@
     <h2>Health Connect (steps and sleep)</h2>
     <p>If you connect Health Connect, MediBaze asks for read-only access to two data types: Steps and Sleep. It never asks to write, change or delete anything in Health Connect, and it does not read any other data type.</p>
     <p>MediBaze reads up to the last 30 days of steps and sleep sessions while the app is open, and saves only daily totals (steps per day and minutes asleep per night) in the encrypted database on your phone. This data is never uploaded to our backend, never synced, never shared with anyone and never used for advertising. It appears in the app's Health and Home screens and, if you choose, in a PDF report you create.</p>
+    <p>Steps and sleep from Health Connect belong to the phone's owner, so they only appear in your own profile and your own reports, never in a family member's.</p>
     <p>You can disconnect at any time in Settings &gt; Connected apps, which stops reading and deletes the saved totals, and you can remove the permission in Health Connect's own settings.</p>
     <p>MediBaze's use of information received from Health Connect adheres to the Health Connect Permissions policy, including the Limited Use requirements.</p>
     <h2>Notifications</h2>
-    <p>Medication, refill and appointment reminders are scheduled on your phone as local notifications. No push service or server is involved. Reminder text on the lock screen is generic and does not show medicine, doctor or clinic names.</p>
+    <p>Medication, refill and appointment reminders are scheduled on your phone as local notifications. No push service or server is involved. Reminder text on the lock screen is generic and never shows medicine, doctor or clinic names.</p>
+    <p>With a Family account, reminders say who they are for using the person's short name (for example &quot;For Mum&quot;). You can turn this off in Settings &gt; Medication reminders &gt; Show names on the lock screen, and reminders then say &quot;For a family member&quot; instead.</p>
     <h2>PDF health report</h2>
     <p>When you export a health report, the PDF is created on your phone. MediBaze does not upload it anywhere. It opens the Android share sheet and the file goes only to the app or person you pick, then MediBaze deletes its temporary copy. Once shared, the copy you sent is handled by that app or person, not by us.</p>
     <h2>What we don't do</h2>
     <p>MediBaze shows no ads and contains no advertising, analytics, crash-reporting or tracking SDKs. We do not sell, rent or trade your data, we do not share it with data brokers or insurers, and we do not use it for profiling or to decide anyone's eligibility for credit, insurance or employment.</p>
     <h2>Keeping and deleting your data</h2>
     <p>Data on your phone stays until you delete it, erase local data or uninstall the app.</p>
+    <p>Removing a family member (Settings &gt; Profiles, then the person, then Remove) deletes their profile, medicines, doses, stock, readings, weights and appointments from your phone, and from your cloud backup the next time it syncs. Their reminders stop straight away. This can't be undone, so the app offers to make a PDF report first.</p>
     <p>Cloud data stays while your account exists. You can delete your account in the app (Settings &gt; Cloud backup &amp; sync &gt; Manage account &gt; Delete account and cloud data), which permanently deletes your account and all of your cloud records straight away. You can also email us to ask for deletion, and we will act within 30 days.</p>
     <h2>Children</h2>
-    <p>MediBaze is not directed at children under 13, and the BMI categories it shows are for adults.</p>
+    <p>MediBaze is for adults. Adults can keep records for family members, including their children; children don't use the app themselves, and MediBaze is not directed at children under 13.</p>
+    <p>A parent or guardian decides what goes in a child's profile and can edit or remove it at any time. Removing it deletes the child's records as described in &quot;Keeping and deleting your data&quot;. Children's names can be hidden from lock-screen reminders in Settings.</p>
+    <p>BMI categories are for adults, so MediBaze shows a BMI number without a category for anyone under 18.</p>
     <h2>Changes to this policy</h2>
     <p>If this policy changes, we will update it on this page and change the effective date. Significant changes will also be noted in the app's release notes.</p>
     <h2>Contact</h2>
