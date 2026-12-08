@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MediBaze privacy policy</title>
+    <meta name="description" content="How MediBaze stores, uses and deletes your health information." />
+    <style>
+      :root { color-scheme: light dark; }
+      body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; line-height: 1.6;
+        max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; color: #0f172a; background: #f8fafc; }
+      h1 { color: #0f766e; font-size: 1.9rem; margin-bottom: 0.25rem; }
+      h2 { color: #0f766e; font-size: 1.2rem; margin-top: 2rem; }
+      .date { color: #475569; margin-top: 0; }
+      .summary { background: #ccfbf1; border-radius: 12px; padding: 0.75rem 1.25rem; }
+      a { color: #0f766e; }
+      @media (prefers-color-scheme: dark) {
+        body { color: #e2e8f0; background: #0b1220; }
+        h1, h2, a { color: #5eead4; }
+        .date { color: #94a3b8; }
+        .summary { background: #134e4a; }
+      }
+    </style>
+  </head>
+  <body>
+    <h1>MediBaze privacy policy</h1>
+    <p class="date">Effective 8 December 2026</p>
+    <p>MediBaze is a personal health record app for Android. It helps you keep your profile, health basics, weight, medications, vitals, medicine stock and doctor appointments in one place. This policy explains what MediBaze stores, where it is kept, who can see it and how to delete it. MediBaze is a personal record keeper, not a medical device, and does not give medical advice.</p>
+    <div class="summary">
+      <h2>In short</h2>
+      <ul>
+        <li>Your health records are stored on your phone in an encrypted database, protected by your PIN.</li>
+        <li>Cloud backup and sync is optional. It is off until you create an account and turn it on.</li>
+        <li>Steps and sleep from Health Connect are read only, stay on your phone and are never uploaded.</li>
+        <li>No ads, no analytics or tracking SDKs, and we never sell or share your data.</li>
+        <li>PDF reports are made on your phone and only go where you choose to share them.</li>
+        <li>You can delete everything at any time from Settings.</li>
+      </ul>
+    </div>
+    <h2>Information you enter</h2>
+    <p>You choose what to enter. This can include your name, date of birth, sex, address, phone, email, emergency contact, height, blood type, allergies, conditions, weight entries, medications and reminder times, doses taken or skipped, blood pressure, blood sugar and heart rate readings, medicine stock counts, and doctor appointments (title, doctor, specialty, location, phone and notes).</p>
+    <p>We use this information only to show it back to you, to calculate things like BMI, adherence and days of medicine left, to schedule your reminders, and to build the PDF report you ask for.</p>
+    <h2>Storage on your phone</h2>
+    <p>Everything you enter is stored on your phone in a database encrypted with SQLCipher. The encryption key is kept in the Android Keystore through secure storage, and the app is locked with a PIN you set. Screenshots and the recent-apps preview are blocked while the app is open.</p>
+    <p>Uninstalling MediBaze, or using Settings &gt; Erase all local data, deletes the database and its key from your phone.</p>
+    <h2>Optional cloud backup and sync</h2>
+    <p>If you create an account and turn on backup, your records (except Health Connect data) are sent over an encrypted connection to our backend on Supabase, hosted in Sydney, Australia (ap-southeast-2). It is used only to back up your records and sync them between your phones. Each row is tied to your account, and database rules allow only your signed-in account to read or change it.</p>
+    <p>Cloud data is encrypted in transit and at rest by Supabase, but it is not end-to-end encrypted. Supabase, as our hosting provider, processes it on our behalf and does not use it for its own purposes.</p>
+    <p>Your account uses your email address and a password. Supabase sends account emails such as sign-up confirmation and password reset.</p>
+    <h2>Health Connect (steps and sleep)</h2>
+    <p>If you connect Health Connect, MediBaze asks for read-only access to two data types: Steps and Sleep. It never asks to write, change or delete anything in Health Connect, and it does not read any other data type.</p>
+    <p>MediBaze reads up to the last 30 days of steps and sleep sessions while the app is open, and saves only daily totals (steps per day and minutes asleep per night) in the encrypted database on your phone. This data is never uploaded to our backend, never synced, never shared with anyone and never used for advertising. It appears in the app's Health and Home screens and, if you choose, in a PDF report you create.</p>
+    <p>You can disconnect at any time in Settings &gt; Connected apps, which stops reading and deletes the saved totals, and you can remove the permission in Health Connect's own settings.</p>
+    <p>MediBaze's use of information received from Health Connect adheres to the Health Connect Permissions policy, including the Limited Use requirements.</p>
+    <h2>Notifications</h2>
+    <p>Medication, refill and appointment reminders are scheduled on your phone as local notifications. No push service or server is involved. Reminder text on the lock screen is generic and does not show medicine, doctor or clinic names.</p>
+    <h2>PDF health report</h2>
+    <p>When you export a health report, the PDF is created on your phone. MediBaze does not upload it anywhere. It opens the Android share sheet and the file goes only to the app or person you pick, then MediBaze deletes its temporary copy. Once shared, the copy you sent is handled by that app or person, not by us.</p>
+    <h2>What we don't do</h2>
+    <p>MediBaze shows no ads and contains no advertising, analytics, crash-reporting or tracking SDKs. We do not sell, rent or trade your data, we do not share it with data brokers or insurers, and we do not use it for profiling or to decide anyone's eligibility for credit, insurance or employment.</p>
+    <h2>Keeping and deleting your data</h2>
+    <p>Data on your phone stays until you delete it, erase local data or uninstall the app.</p>
+    <p>Cloud data stays while your account exists. You can delete your account in the app (Settings &gt; Cloud backup &amp; sync &gt; Manage account &gt; Delete account and cloud data), which permanently deletes your account and all of your cloud records straight away. You can also email us to ask for deletion, and we will act within 30 days.</p>
+    <h2>Children</h2>
+    <p>MediBaze is not directed at children under 13, and the BMI categories it shows are for adults.</p>
+    <h2>Changes to this policy</h2>
+    <p>If this policy changes, we will update it on this page and change the effective date. Significant changes will also be noted in the app's release notes.</p>
+    <h2>Contact</h2>
+    <p>Questions or requests about your privacy or your data: <a href="mailto:c360.click@gmail.com">c360.click@gmail.com</a></p>
+  </body>
+</html>
